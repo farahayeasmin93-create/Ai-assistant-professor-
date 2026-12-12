@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="accessibility_service_label">Jarvis AI Automation</string>
+    <string name="accessibility_service_description">Allows Jarvis AI to read visible screen text, auto-scroll YouTube Shorts and Instagram Reels, and perform voice-triggered clicks or typing strictly after your explicit authorization.</string>
+    <string name="emergency_stop">STOP</string>
+    <string name="emergency_stop_desc">Emergency stop all automation and voice tasks immediately</string>
+    <string name="nav_hud">Core</string>
+    <string name="nav_chat">AI Chat</string>
+    <string name="nav_automate">Automate</string>
+    <string name="nav_security">Security</string>
+    <string name="status_ready">STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_wake_ready">WAKE READY</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_automating">AUTO-SCROLL</string>
+    <string name="wake_word_label">Hey JARVIS</string>
+    <string name="mic_button_desc">Tap to speak a voice command or question</string>
+    <string name="start_automation">Start Automation</string>
+    <string name="stop_automation">Stop Automation</string>
+    <string name="chat_input_placeholder_en">Ask Jarvis anything or issue a command…</string>
+    <string name="chat_input_placeholder_hi">जार्विस से कुछ भी पूछें या कमांड दें…</string>
+    <string name="confirm_action_title">Authorization Required</string>
+    <string name="confirm_approve">Authorize &amp; Execute</string>
+    <string name="confirm_deny">Deny</string>
+</resources>
